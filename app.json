@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "vroom-mobile",
+    "slug": "vroom-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/AppIcon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bobbyleu1.vroommobile",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "Vroom needs access to your camera to allow you to record and upload videos.",
+        "NSPhotoLibraryUsageDescription": "Vroom needs access to your media library to upload saved videos or images.",
+        "NSMicrophoneUsageDescription": "Vroom needs access to your microphone to record audio for videos."
+      },
+      "appleTeamId": "Y9LC8G72Z7"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/AppIcon.png",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.bobbyleu1.vroommobile"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-camera",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app needs access to your photos to upload media.",
+          "cameraPermission": "The app needs access to your camera to take photos and videos.",
+          "microphonePermission": "The app needs access to your microphone to record videos."
+        }
+      ],
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-6842873031676463~4241636873",
+          "iosAppId": "ca-app-pub-6842873031676463~2738867414"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "49513f8d-d50b-4469-b988-bf9caf4409ae"
+      }
+    }
+  }
+}
